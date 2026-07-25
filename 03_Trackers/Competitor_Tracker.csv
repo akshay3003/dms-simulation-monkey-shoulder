@@ -3,3 +3,7 @@ Period,Company,Price_Alesa_Germany,Price_Alesa_USA,Price_Alesa_China,Price_Alesa
 0,Top Notch (1-2),150,175,1185,16469,210,245,1652,23096,270,315,2155,29532,25.00,25.00,25.00,,All companies identical at Doing Phase P0 (symmetric start)
 0,Maverick (1-3),150,175,1185,16469,210,245,1652,23096,270,315,2155,29532,25.00,25.00,25.00,,All companies identical at Doing Phase P0 (symmetric start)
 0,Monkey Shoulder (1-4 - us),150,175,1185,16469,210,245,1652,23096,270,315,2155,29532,25.00,25.00,25.00,,All companies identical at Doing Phase P0 (symmetric start)
+1,Benchmark (1-1),150,175,1185,16469,210,245,1652,23096,270,315,2155,29532,27.40,25.00,25.20,,Static reference co. Prices=MR Type1 P1; shares=blended new-orders. Quality 100.
+1,Top Notch (1-2),150,175,1185,16469,216,252,1700,23750,270,315,2155,29532,24.60,25.20,26.80,,Raised Bordo prices across the board. Quality index 106.13 (industry-leading).
+1,Maverick (1-3),150,166,1185,16469,210,238,1652,23096,275,315,2263,31009,29.60,26.70,24.40,,Cut Alesa USA to 166 -> 35.4% USA Alesa share. Raised Carti (Ger/China/India). Quality 104.25.
+1,Monkey Shoulder (1-4 - us),150,175,1185,16469,210,245,1652,23096,270,315,2155,29532,18.50,23.10,23.50,1785430,"Alesa USA comms typo 19,600 -> USA Alesa 6.98%. Bordo stockouts. Quality 100 (-2.52% vs avg). Comms_Spend_Total in EUR."
