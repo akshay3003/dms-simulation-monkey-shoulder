@@ -1,0 +1,13 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Scratch / temp
+scratchpad/
+*.tmp
+
+# If emails are ever restored locally, keep them out of the public repo:
+*_PRIVATE.md
+*_contacts.md

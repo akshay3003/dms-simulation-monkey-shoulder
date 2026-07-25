@@ -1,0 +1,1332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet" xmlns:html="http://www.w3.org/TR/REC-html40">
+  <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+    <Author>Prof. Dr. Ashok N. Ullal</Author>
+    <LastAuthor>Prof. Dr. Ashok N. Ullal</LastAuthor>
+    <Created>2009-07-31T12:14:42Z</Created>
+    <LastSaved>2009-07-31T12:14:42Z</LastSaved>
+    <Company>iBizSim: International Business Simulations</Company>
+    <Version>12.00</Version>
+  </DocumentProperties>
+  <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+    <WindowHeight>9855</WindowHeight>
+    <WindowWidth>15180</WindowWidth>
+    <WindowTopX>480</WindowTopX>
+    <WindowTopY>45</WindowTopY>
+    <ProtectStructure>False</ProtectStructure>
+    <ProtectWindows>False</ProtectWindows>
+  </ExcelWorkbook>
+  <Styles>
+    <Style ss:ID="Default" ss:Name="Normal">
+      <Alignment ss:Vertical="Bottom"/>
+      <Borders/>
+      <Font ss:FontName="Arial"/>
+      <Interior/>
+      <NumberFormat/>
+      <Protection/>
+    </Style>
+    <Style ss:ID="s21">
+      <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+    </Style>
+    <Style ss:ID="s23">
+      <Font ss:FontName="Arial" x:Family="Swiss" ss:Bold="1"/>
+    </Style>
+    <Style ss:ID="s24">
+      <Alignment ss:Vertical="Bottom"/>
+      <Font ss:FontName="Arial" x:Family="Swiss" ss:Bold="1"/>
+    </Style>
+    <Style ss:ID="s25">
+      <Alignment ss:Horizontal="Left" ss:Vertical="Bottom" ss:WrapText="1"/>
+    </Style>
+    <Style ss:ID="s26">
+      <Alignment ss:Horizontal="Right" ss:Vertical="Bottom" ss:WrapText="1"/>
+    </Style>
+    <Style ss:ID="s28">
+      <Alignment ss:Vertical="Bottom" ss:WrapText="1"/>
+      <NumberFormat ss:Formaversion="1.0" t="#,##0"/>
+    </Style>
+    <Style ss:ID="s29">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0"/>
+    </Style>
+    <Style ss:ID="s30">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.00"/>
+    </Style>
+    <Style ss:ID="s31">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.0000"/>
+    </Style>
+    <Style ss:ID="s32">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.000000"/>
+    </Style>
+    <Style ss:ID="s33">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="Standard"/>
+    </Style>
+    <Style ss:ID="s34">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0"/>
+      <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s35">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.00"/>
+      <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s36">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.0000"/>
+      <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s37">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.000000"/>
+      <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s38">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="Standard"/>
+      <Interior ss:Color="#FF0000" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s39">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0"/>
+      <Interior ss:Color="#FF9900" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s40">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.00"/>
+      <Interior ss:Color="#FF9900" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s41">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.0000"/>
+      <Interior ss:Color="#FF9900" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s42">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.000000"/>
+      <Interior ss:Color="#FF9900" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s43">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="Standard"/>
+      <Interior ss:Color="#FF9900" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s44">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0"/>
+      <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s45">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.00"/>
+      <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s46">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.0000"/>
+      <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s47">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="#,##0.000000"/>
+      <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+    </Style>
+    <Style ss:ID="s48">
+      <Alignment ss:Vertical="Bottom"/>
+      <NumberFormat ss:Format="Standard"/>
+      <Interior ss:Color="#FFFF00" ss:Pattern="Solid"/>
+    </Style>
+  </Styles>
+  <Worksheet ss:Name="Company">
+    <Table ss:ExpandedColumnCount="10" ss:ExpandedRowCount="500" x:FullColumns="1" x:FullRows="1" ss:DefaultColumnWidth="60" ss:DefaultRowHeight="13.2">
+      <Column ss:AutoFitWidth="0" ss:Width="220"/>
+      <Row>
+        <Cell ss:MergeAcross="3" ss:StyleID="s24">
+          <Data ss:Type="String">iBizSim: International Business Simulations: Decision Report</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">July 25, 2026</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Industry 1 Company 4: Monkey Shoulder</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Period number 4</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">1. Company</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">1.1 Decisions with effect in this period</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Lean management</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">70000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">Euro</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Payment of dividends</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">2</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">%</Data>
+        </Cell>
+      </Row>
+    </Table>
+    <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+      <PageSetup>
+        <Header x:Margin="0.4921259845"/>
+        <Footer x:Margin="0.4921259845"/>
+      </PageSetup>
+      <Selected/>
+      <Panes>
+        <Pane>
+          <Number>3</Number>
+          <RangeSelection>R1C1:R1C4</RangeSelection>
+        </Pane>
+      </Panes>
+      <ProtectObjects>False</ProtectObjects>
+      <ProtectScenarios>False</ProtectScenarios>
+    </WorksheetOptions>
+  </Worksheet>
+  <Worksheet ss:Name="Sales">
+    <Table ss:ExpandedColumnCount="10" ss:ExpandedRowCount="500" x:FullColumns="1" x:FullRows="1" ss:DefaultColumnWidth="60" ss:DefaultRowHeight="13.2">
+      <Column ss:AutoFitWidth="0" ss:Width="220"/>
+      <Row>
+        <Cell ss:MergeAcross="3" ss:StyleID="s24">
+          <Data ss:Type="String">iBizSim: International Business Simulations: Decision Report</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">July 25, 2026</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Industry 1 Company 4: Monkey Shoulder</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Period number 4</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">2. Sales</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">2.1 Decisions with effect in this period</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:MergeAcross="2" ss:StyleID="s21">
+          <Data ss:Type="String">Product policy</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Alesa</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">200000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">Euro</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Bordo</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">200000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">Euro</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Germany</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">U.S.A.</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">China</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">India</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:MergeAcross="2" ss:StyleID="s21">
+          <Data ss:Type="String">Planned demand</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Alesa</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">units</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Bordo</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">units</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:MergeAcross="2" ss:StyleID="s21">
+          <Data ss:Type="String">Price policy: Sales price</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Alesa</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">165</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">237</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">1617</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">11301</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">CU</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Bordo</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">225</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">320</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">2192</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">15421</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">CU</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:MergeAcross="2" ss:StyleID="s21">
+          <Data ss:Type="String">Communication policy: Advertising, sales promotion</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Alesa</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">210000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">309130</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">913291</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">5885749</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">CU</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Bordo</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">100000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">165606</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">410981</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">3531449</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">CU</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:MergeAcross="2" ss:StyleID="s21">
+          <Data ss:Type="String">Distribution policy - Marketing logistics: Planned transport quantities</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Alesa</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">35000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">23000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">17000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">19000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">units</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Bordo</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">14000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">9000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">3500</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">5000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">units</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Training of sales personnel</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">65000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">99363</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">182658</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">1177150</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">CU</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Sales branches</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">530000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">552005</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">2566338</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">20953269</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">CU</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:MergeAcross="2" ss:StyleID="s21">
+          <Data ss:Type="String">Market research reports</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Type 1</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">yes</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Type 2</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">yes</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Type 3</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">yes</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">   Type 4</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">yes</Data>
+        </Cell>
+      </Row>
+    </Table>
+    <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+      <PageSetup>
+        <Header x:Margin="0.4921259845"/>
+        <Footer x:Margin="0.4921259845"/>
+      </PageSetup>
+      <Selected/>
+      <Panes>
+        <Pane>
+          <Number>3</Number>
+          <RangeSelection>R1C1:R1C4</RangeSelection>
+        </Pane>
+      </Panes>
+      <ProtectObjects>False</ProtectObjects>
+      <ProtectScenarios>False</ProtectScenarios>
+    </WorksheetOptions>
+  </Worksheet>
+  <Worksheet ss:Name="Purchasing">
+    <Table ss:ExpandedColumnCount="10" ss:ExpandedRowCount="500" x:FullColumns="1" x:FullRows="1" ss:DefaultColumnWidth="60" ss:DefaultRowHeight="13.2">
+      <Column ss:AutoFitWidth="0" ss:Width="220"/>
+      <Row>
+        <Cell ss:MergeAcross="3" ss:StyleID="s24">
+          <Data ss:Type="String">iBizSim: International Business Simulations: Decision Report</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">July 25, 2026</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Industry 1 Company 4: Monkey Shoulder</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Period number 4</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">3. Purchasing</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">3.1 Decisions with effect in this period</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Aurit</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Bekat</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Calot</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Urgent orders of raw materials</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">units</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Market research reports</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">yes</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">3.2 Decisions with effect in the next period</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Aurit</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Bekat</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Calot</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Orders of raw materials</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">300000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">180000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">90000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">units</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Alesa</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Bordo</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Orders of bought-in goods</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">units</Data>
+        </Cell>
+      </Row>
+    </Table>
+    <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+      <PageSetup>
+        <Header x:Margin="0.4921259845"/>
+        <Footer x:Margin="0.4921259845"/>
+      </PageSetup>
+      <Selected/>
+      <Panes>
+        <Pane>
+          <Number>3</Number>
+          <RangeSelection>R1C1:R1C4</RangeSelection>
+        </Pane>
+      </Panes>
+      <ProtectObjects>False</ProtectObjects>
+      <ProtectScenarios>False</ProtectScenarios>
+    </WorksheetOptions>
+  </Worksheet>
+  <Worksheet ss:Name="Production">
+    <Table ss:ExpandedColumnCount="10" ss:ExpandedRowCount="500" x:FullColumns="1" x:FullRows="1" ss:DefaultColumnWidth="60" ss:DefaultRowHeight="13.2">
+      <Column ss:AutoFitWidth="0" ss:Width="220"/>
+      <Row>
+        <Cell ss:MergeAcross="3" ss:StyleID="s24">
+          <Data ss:Type="String">iBizSim: International Business Simulations: Decision Report</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">July 25, 2026</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Industry 1 Company 4: Monkey Shoulder</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Period number 4</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">4. Production</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">4.1 Decisions with effect in this period</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Alesa</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Bordo</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String"/>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Planned production quantity</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">96000</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">36000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">units</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Production priority</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">1</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">2</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">priority number</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Total quality management</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">80000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">Euro</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Production technology</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">180000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">Euro</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Total overtime per period</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">hours</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Sale of machines</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">machines</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Personnel appointed</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">11</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">persons</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Training of personnel</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">80000</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">Euro</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Use the 2nd shift in this period?</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">yes</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">4.2 Decisions with effect in the next period</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Purchase of machines</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">machines</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Notice of dismissal of personnel</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">persons</Data>
+        </Cell>
+      </Row>
+    </Table>
+    <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+      <PageSetup>
+        <Header x:Margin="0.4921259845"/>
+        <Footer x:Margin="0.4921259845"/>
+      </PageSetup>
+      <Selected/>
+      <Panes>
+        <Pane>
+          <Number>3</Number>
+          <RangeSelection>R1C1:R1C4</RangeSelection>
+        </Pane>
+      </Panes>
+      <ProtectObjects>False</ProtectObjects>
+      <ProtectScenarios>False</ProtectScenarios>
+    </WorksheetOptions>
+  </Worksheet>
+  <Worksheet ss:Name="Finances">
+    <Table ss:ExpandedColumnCount="10" ss:ExpandedRowCount="500" x:FullColumns="1" x:FullRows="1" ss:DefaultColumnWidth="60" ss:DefaultRowHeight="13.2">
+      <Column ss:AutoFitWidth="0" ss:Width="220"/>
+      <Row>
+        <Cell ss:MergeAcross="3" ss:StyleID="s24">
+          <Data ss:Type="String">iBizSim: International Business Simulations: Decision Report</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">July 25, 2026</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Industry 1 Company 4: Monkey Shoulder</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">Period number 4</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">5. Finances</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">5.1 Decisions with effect in this period</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String"/>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">Germany</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">U.S.A.</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">China</Data>
+        </Cell>
+        <Cell ss:StyleID="s26">
+          <Data ss:Type="String">India</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Factoring</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">no</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">no</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">no</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">no</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Exchange rate fixing</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">no</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">no</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">no</Data>
+        </Cell>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">no</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Application for long-term loans</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">Euro</Data>
+        </Cell>
+      </Row>
+      <Row/>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Fixed-term deposits with banks</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">Euro</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s23">
+          <Data ss:Type="String">5.2 Decisions with effect in the next period</Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell>
+          <Data ss:Type="String"> </Data>
+        </Cell>
+      </Row>
+      <Row>
+        <Cell ss:StyleID="s21">
+          <Data ss:Type="String">Redemption of long-term loans</Data>
+        </Cell>
+        <Cell ss:StyleID="s29">
+          <Data ss:Type="Number">0</Data>
+        </Cell>
+        <Cell ss:MergeAcross="1" ss:StyleID="s21">
+          <Data ss:Type="String">Euro</Data>
+        </Cell>
+      </Row>
+    </Table>
+    <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+      <PageSetup>
+        <Header x:Margin="0.4921259845"/>
+        <Footer x:Margin="0.4921259845"/>
+      </PageSetup>
+      <Selected/>
+      <Panes>
+        <Pane>
+          <Number>3</Number>
+          <RangeSelection>R1C1:R1C4</RangeSelection>
+        </Pane>
+      </Panes>
+      <ProtectObjects>False</ProtectObjects>
+      <ProtectScenarios>False</ProtectScenarios>
+    </WorksheetOptions>
+  </Worksheet>
+</Workbook>

@@ -1,0 +1,2 @@
+Period,Date_Entered,Cash,Debt_Equity_Ratio,Overdraft_Used,Image_Germany,Image_USA,Image_China,Image_India,Market_Share_Alesa,Market_Share_Bordo,Market_Share_Carti,Revenue,Net_Profit,Stock_Value_Central,WIP,Machines,Trained_Workers,Notes
+0,2026-07-25,7923421,107.50,7450302,100,100,100,100,25.00,25.00,25.00,31693682,622694,,,160,327,Doing Phase real baseline. Revenue=income from sales(EUR); Net_Profit=after 40% tax; Stock_Value_Central=finished goods 21770491 total (not split by product here)

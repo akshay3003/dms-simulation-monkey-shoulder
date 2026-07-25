@@ -1,0 +1,5 @@
+Period,Company,Price_Alesa_Germany,Price_Alesa_USA,Price_Alesa_China,Price_Alesa_India,Price_Bordo_Germany,Price_Bordo_USA,Price_Bordo_China,Price_Bordo_India,Price_Carti_Germany,Price_Carti_USA,Price_Carti_China,Price_Carti_India,Market_Share_Alesa,Market_Share_Bordo,Market_Share_Carti,Comms_Spend_Total,Notes
+0,Benchmark (1-1),150,175,1185,16469,210,245,1652,23096,270,315,2155,29532,25.00,25.00,25.00,,All companies identical at Doing Phase P0 (symmetric start)
+0,Top Notch (1-2),150,175,1185,16469,210,245,1652,23096,270,315,2155,29532,25.00,25.00,25.00,,All companies identical at Doing Phase P0 (symmetric start)
+0,Maverick (1-3),150,175,1185,16469,210,245,1652,23096,270,315,2155,29532,25.00,25.00,25.00,,All companies identical at Doing Phase P0 (symmetric start)
+0,Monkey Shoulder (1-4 - us),150,175,1185,16469,210,245,1652,23096,270,315,2155,29532,25.00,25.00,25.00,,All companies identical at Doing Phase P0 (symmetric start)
